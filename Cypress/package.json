@@ -1,0 +1,13 @@
+
+{
+  "name": "cypress-saucedemo",
+  "version": "1.0.0",
+  "description": "Test automatizado de SauceDemo con Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
