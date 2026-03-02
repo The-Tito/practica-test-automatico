@@ -1,1 +1,4 @@
-/workspaces/practica-test-automatico/Selenium/src/test/java/com/saucedemo/SauceDemoTest.java
+/workspaces/practica-test-automatico/Selenium/src/test/java/com/demoblaze/base/BaseTest.java
+/workspaces/practica-test-automatico/Selenium/src/test/java/com/demoblaze/pages/CartPage.java
+/workspaces/practica-test-automatico/Selenium/src/test/java/com/demoblaze/pages/HomePage.java
+/workspaces/practica-test-automatico/Selenium/src/test/java/com/demoblaze/tests/CartTest.java

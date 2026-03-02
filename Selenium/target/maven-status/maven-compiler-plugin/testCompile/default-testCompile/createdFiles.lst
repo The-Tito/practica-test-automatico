@@ -1,1 +1,4 @@
-com/saucedemo/SauceDemoTest.class
+com/demoblaze/pages/CartPage.class
+com/demoblaze/tests/CartTest.class
+com/demoblaze/pages/HomePage.class
+com/demoblaze/base/BaseTest.class
